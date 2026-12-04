@@ -1,0 +1,3 @@
+dataset,category,method,mode,table,detector,size,threshold_cal,auroc,ap,fpr95,recall_cal,fpr_cal,run,n_fp_cal,n_tp_cal,n_normal,n_anomalous,influence_cal,tau_q,f_q,r_q,cal_fa_ref,cal_fa_method,cal_fa_corrected,cal_fa_new,cal_defects_recovered,cal_defects_lost
+openad,openad,RD4AD,main,main,RD4AD,0,0.39578399211168286,0.605605656896905,0.5458915536139326,0.8361344537815126,0.04878048780487805,0.10504201680672269,rd4ad,25,12,238,246,,,,,,,,,,
+openad,openad,RD4AD + ReCover,main,main,RD4AD,8822,0.3586258235573769,0.6801427888228463,0.6321504586511593,0.8361344537815126,0.2601626016260163,0.1134453781512605,rd4ad,27,64,238,246,0.06885967403650284,0.99,0.99,0.1,25.0,27.0,6.0,8.0,52.0,0.0

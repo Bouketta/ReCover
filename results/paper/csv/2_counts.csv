@@ -1,0 +1,8 @@
+,MVTec AD,MVTec AD,MVTec AD,MVTec AD,VisA,VisA,VisA,VisA,Open-AD,Open-AD,Open-AD,Open-AD
+,n_fp_cal,n_normal,n_tp_cal,n_anomalous,n_fp_cal,n_normal,n_tp_cal,n_anomalous,n_fp_cal,n_normal,n_tp_cal,n_anomalous
+method,,,,,,,,,,,,
+PatchCore,49,467,1132,1258,17,962,777,1200,22,238,159,246
+RD4AD,32,467,1126,1258,11,962,721,1200,25,238,12,246
+RD4AD + ReCover,32,467,1149,1258,14,962,731,1200,27,238,64,246
+Dinomaly,17,467,1209,1258,17,962,919,1200,34,238,178,246
+Dinomaly + ReCover,14,467,1214,1258,15,962,941,1200,28,238,183,246

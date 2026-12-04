@@ -1,0 +1,1360 @@
+{
+ "cal": [
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/139.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/111.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/456.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/459.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/363.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/032.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/334.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/246.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/137.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/042.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/083.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/202.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/067.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/489.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/114.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/018.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/070.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/491.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/072.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/109.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/226.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/445.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/179.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/225.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/092.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/116.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/483.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/374.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/412.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/058.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/420.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/345.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/028.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/011.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/452.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/434.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/288.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/327.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/031.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/361.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/394.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/372.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/440.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/129.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/057.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/061.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/451.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/183.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/388.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/007.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/097.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/310.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/208.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/147.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/065.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/490.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/074.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/191.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/255.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/215.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/383.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/478.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/314.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/496.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/203.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/240.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/141.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/264.JPG"
+ ],
+ "design": [
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/338.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/413.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/302.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/494.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/144.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/103.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/408.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/004.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/219.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/277.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/287.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/047.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/433.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/231.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/472.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/180.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/001.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/322.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/466.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/168.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/120.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/026.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/073.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/439.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/411.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/088.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/063.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/172.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/222.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/409.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/290.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/151.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/099.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/380.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/175.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/419.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/156.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/393.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/150.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/437.JPG"
+ ],
+ "train": [
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/346.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/030.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/127.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/254.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/002.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/119.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/299.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/368.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/481.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/017.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/457.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/090.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/227.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/258.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/259.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/174.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/020.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/424.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/450.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/279.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/126.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/075.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/005.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/210.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/112.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/133.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/362.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/316.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/249.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/082.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/464.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/268.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/201.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/029.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/229.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/160.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/164.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/059.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/220.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/086.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/488.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/193.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/473.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/278.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/025.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/355.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/475.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/295.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/015.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/131.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/216.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/091.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/138.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/010.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/209.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/296.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/243.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/340.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/492.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/348.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/204.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/371.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/379.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/200.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/350.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/274.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/469.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/396.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/196.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/493.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/339.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/212.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/447.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/223.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/454.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/319.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/125.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/414.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/062.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/230.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/353.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/331.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/194.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/054.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/306.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/432.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/237.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/252.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/117.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/207.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/417.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/253.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/283.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/037.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/465.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/387.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/165.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/257.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/188.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/078.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/171.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/100.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/385.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/211.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/318.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/038.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/477.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/153.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/418.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/238.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/094.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/289.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/315.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/128.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/480.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/192.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/157.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/043.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/269.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/184.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/357.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/311.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/101.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/349.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/085.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/142.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/294.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/159.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/354.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/280.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/190.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/360.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/003.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/048.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/332.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/356.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/256.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/167.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/034.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/069.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/149.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/390.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/366.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/234.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/044.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/189.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/218.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/033.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/425.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/095.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/262.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/485.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/300.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/113.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/422.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/365.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/495.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/261.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/281.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/304.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/102.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/242.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/195.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/438.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/040.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/421.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/373.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/375.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/358.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/235.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/312.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/330.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/118.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/267.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/325.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/382.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/110.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/014.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/021.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/397.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/205.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/391.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/364.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/066.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/381.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/406.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/016.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/462.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/298.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/320.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/027.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/335.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/079.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/455.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/442.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/236.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/403.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/096.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/206.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/123.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/474.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/152.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/009.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/476.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/423.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/187.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/395.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/271.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/064.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/378.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/426.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/046.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/198.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/497.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/251.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/154.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/323.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/232.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/329.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/121.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/132.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/292.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/155.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/293.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/217.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/407.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/427.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/022.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/081.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/071.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/049.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/039.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/265.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/443.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/370.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/431.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/019.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/106.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/107.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/105.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/162.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/135.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/321.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/177.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/498.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/333.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/416.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/248.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/161.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/328.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/436.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/468.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/449.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/301.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/429.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/441.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/068.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/470.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/163.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/448.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/169.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/060.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/273.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/285.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/178.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/045.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/051.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/250.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/303.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/077.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/134.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/124.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/317.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/108.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/036.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/399.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/182.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/463.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/136.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/186.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/275.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/343.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/000.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/351.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/376.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/404.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/221.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/410.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/052.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/008.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/305.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/035.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/146.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/291.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/247.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/486.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/308.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/115.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/359.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/341.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/176.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/241.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/197.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/056.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/313.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/263.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/185.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/386.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/041.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/415.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/055.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/173.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/080.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/336.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/458.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/401.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/297.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/140.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/453.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/347.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/053.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/428.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/499.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/158.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/076.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/282.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/122.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/326.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/199.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/266.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/170.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/471.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/444.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/224.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/270.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/286.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/145.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/024.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/233.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/430.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/214.JPG",
+  "data/datasets/VisA_pytorch/1cls/pipe_fryum/train/good/479.JPG"
+ ],
+ "test": [
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/000.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/000.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/001.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/001.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/002.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/002.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/003.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/003.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/004.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/004.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/005.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/005.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/006.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/006.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/007.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/007.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/008.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/008.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/009.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/009.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/010.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/010.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/011.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/011.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/012.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/012.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/013.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/013.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/014.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/014.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/015.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/015.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/016.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/016.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/017.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/017.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/018.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/018.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/019.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/019.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/020.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/020.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/021.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/021.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/022.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/022.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/023.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/023.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/024.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/024.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/025.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/025.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/026.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/026.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/027.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/027.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/028.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/028.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/029.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/029.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/030.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/030.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/031.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/031.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/032.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/032.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/033.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/033.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/034.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/034.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/035.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/035.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/036.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/036.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/037.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/037.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/038.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/038.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/039.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/039.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/040.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/040.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/041.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/041.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/042.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/042.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/043.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/043.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/044.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/044.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/045.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/045.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/046.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/046.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/047.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/047.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/048.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/048.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/049.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/049.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/050.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/050.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/051.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/051.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/052.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/052.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/053.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/053.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/054.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/054.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/055.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/055.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/056.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/056.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/057.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/057.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/058.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/058.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/059.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/059.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/060.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/060.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/061.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/061.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/062.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/062.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/063.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/063.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/064.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/064.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/065.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/065.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/066.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/066.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/067.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/067.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/068.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/068.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/069.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/069.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/070.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/070.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/071.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/071.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/072.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/072.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/073.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/073.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/074.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/074.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/075.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/075.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/076.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/076.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/077.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/077.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/078.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/078.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/079.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/079.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/080.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/080.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/081.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/081.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/082.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/082.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/083.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/083.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/084.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/084.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/085.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/085.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/086.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/086.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/087.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/087.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/088.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/088.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/089.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/089.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/090.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/090.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/091.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/091.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/092.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/092.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/093.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/093.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/094.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/094.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/095.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/095.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/096.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/096.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/097.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/097.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/098.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/098.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/bad/099.JPG",
+   "label": 1,
+   "mask": "data/datasets/VisA_pytorch/1cls/pipe_fryum/ground_truth/bad/099.png",
+   "type": "bad"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/006.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/012.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/013.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/023.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/050.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/084.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/087.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/089.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/093.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/098.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/104.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/130.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/143.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/148.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/166.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/181.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/213.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/228.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/239.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/244.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/245.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/260.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/272.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/276.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/284.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/307.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/309.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/324.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/337.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/342.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/344.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/352.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/367.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/369.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/377.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/384.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/389.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/392.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/398.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/400.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/402.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/405.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/435.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/446.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/460.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/461.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/467.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/482.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/484.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/VisA_pytorch/1cls/pipe_fryum/test/good/487.JPG",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  }
+ ]
+}

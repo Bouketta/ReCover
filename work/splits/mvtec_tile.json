@@ -1,0 +1,942 @@
+{
+ "cal": [
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/220.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/162.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/116.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/119.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/229.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/026.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/095.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/161.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/059.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/173.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/213.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/131.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/164.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/071.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/207.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/206.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/044.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/096.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/040.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/211.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/049.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/214.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/165.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/132.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/104.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/076.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/115.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/142.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/201.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/134.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/112.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/192.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/176.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/092.png"
+ ],
+ "design": [
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/029.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/032.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/146.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/058.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/205.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/172.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/019.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/209.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/101.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/004.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/167.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/006.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/039.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/109.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/148.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/060.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/043.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/070.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/051.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/046.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/013.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/190.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/094.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/097.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/065.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/153.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/001.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/128.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/110.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/100.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/099.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/011.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/184.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/227.png"
+ ],
+ "train": [
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/088.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/203.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/178.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/127.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/068.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/144.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/005.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/168.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/197.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/012.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/007.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/054.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/152.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/021.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/135.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/028.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/093.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/034.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/002.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/150.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/208.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/042.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/189.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/117.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/169.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/014.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/078.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/041.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/155.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/045.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/123.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/082.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/195.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/063.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/057.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/222.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/147.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/053.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/105.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/075.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/086.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/202.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/108.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/030.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/221.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/182.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/210.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/067.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/191.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/196.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/050.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/087.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/069.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/106.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/118.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/089.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/174.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/225.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/226.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/009.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/038.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/033.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/022.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/017.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/121.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/181.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/008.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/137.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/166.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/047.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/151.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/187.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/157.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/228.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/159.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/183.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/073.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/215.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/198.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/138.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/170.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/179.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/031.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/074.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/185.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/218.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/027.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/125.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/223.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/081.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/020.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/177.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/114.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/139.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/036.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/061.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/056.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/145.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/048.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/016.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/083.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/062.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/085.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/126.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/188.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/000.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/160.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/171.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/102.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/023.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/003.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/140.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/015.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/224.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/133.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/113.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/217.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/141.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/052.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/163.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/156.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/080.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/111.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/090.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/199.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/143.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/120.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/084.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/175.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/018.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/186.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/025.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/079.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/037.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/154.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/180.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/136.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/064.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/204.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/158.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/024.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/193.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/219.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/072.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/035.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/129.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/055.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/149.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/091.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/122.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/077.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/212.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/200.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/103.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/124.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/130.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/066.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/010.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/107.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/194.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/098.png",
+  "data/datasets/mvtec_anomaly_detection/tile/train/good/216.png"
+ ],
+ "test": [
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/000.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/000_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/001.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/001_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/002.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/002_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/003.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/003_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/004.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/004_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/005.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/005_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/006.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/006_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/007.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/007_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/008.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/008_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/009.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/009_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/010.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/010_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/011.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/011_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/012.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/012_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/013.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/013_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/014.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/014_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/015.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/015_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/crack/016.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/crack/016_mask.png",
+   "type": "crack"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/000.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/000_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/001.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/001_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/002.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/002_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/003.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/003_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/004.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/004_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/005.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/005_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/006.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/006_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/007.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/007_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/008.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/008_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/009.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/009_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/010.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/010_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/011.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/011_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/012.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/012_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/013.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/013_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/014.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/014_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/015.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/015_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/016.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/016_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/glue_strip/017.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/glue_strip/017_mask.png",
+   "type": "glue_strip"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/000.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/001.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/002.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/003.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/004.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/005.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/006.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/007.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/008.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/009.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/010.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/011.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/012.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/013.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/014.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/015.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/016.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/017.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/018.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/019.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/020.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/021.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/022.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/023.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/024.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/025.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/026.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/027.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/028.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/029.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/030.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/031.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/good/032.png",
+   "label": 0,
+   "mask": null,
+   "type": "good"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/000.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/000_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/001.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/001_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/002.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/002_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/003.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/003_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/004.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/004_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/005.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/005_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/006.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/006_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/007.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/007_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/008.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/008_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/009.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/009_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/010.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/010_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/011.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/011_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/012.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/012_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/013.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/013_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/014.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/014_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/gray_stroke/015.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/gray_stroke/015_mask.png",
+   "type": "gray_stroke"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/000.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/000_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/001.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/001_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/002.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/002_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/003.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/003_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/004.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/004_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/005.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/005_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/006.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/006_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/007.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/007_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/008.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/008_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/009.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/009_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/010.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/010_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/011.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/011_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/012.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/012_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/013.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/013_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/014.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/014_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/015.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/015_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/016.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/016_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/oil/017.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/oil/017_mask.png",
+   "type": "oil"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/000.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/000_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/001.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/001_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/002.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/002_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/003.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/003_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/004.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/004_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/005.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/005_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/006.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/006_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/007.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/007_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/008.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/008_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/009.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/009_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/010.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/010_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/011.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/011_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/012.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/012_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/013.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/013_mask.png",
+   "type": "rough"
+  },
+  {
+   "path": "data/datasets/mvtec_anomaly_detection/tile/test/rough/014.png",
+   "label": 1,
+   "mask": "data/datasets/mvtec_anomaly_detection/tile/ground_truth/rough/014_mask.png",
+   "type": "rough"
+  }
+ ]
+}

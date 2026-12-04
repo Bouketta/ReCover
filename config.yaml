@@ -1,0 +1,68 @@
+# ReCover experiments: the only file you need to edit.
+
+paths:
+  data_root: ./data/datasets        # folder that holds the three datasets below (edit this line)
+  work_dir: ./work                 # splits, trained models, memories, logs (large, internal)
+  results_dir: ./results           # tables and figures for the paper
+  dinomaly_repo: ./Dinomaly        # official Dinomaly code (cloned by setup_server.sh)
+
+datasets:
+  mvtec:
+    root: mvtec_anomaly_detection   # relative to data_root
+    categories: [carpet, grid, leather, tile, wood, bottle, cable, capsule, hazelnut,
+                 metal_nut, pill, screw, toothbrush, transistor, zipper]
+    train_iters: 10000             # official Dinomaly setting (multi-class, one model per dataset)
+  visa:
+    root: VisA_pytorch/1cls          # created by setup_server.sh
+    categories: [candle, capsules, cashew, chewinggum, fryum, macaroni1, macaroni2,
+                 pcb1, pcb2, pcb3, pcb4, pipe_fryum]
+    train_iters: 10000
+  openad:
+    root: OpenAD
+    categories: []                 # empty list = the root folder is a single category
+    train_dir: imgs_train/0        # normal training images
+    test_dirs: {imgs_test/0: 0, imgs_test/1: 1}   # folder: label (0 normal, 1 anomalous), no masks
+    train_iters: 5000              # official Dinomaly single-class setting
+    design_max_images: 80
+
+split:                             # normal training images of each category
+  train: 0.70
+  design: 0.15
+  cal: 0.15
+  design_max_images: 40            # cap on DESIGN images (the rest stays in TRAIN)
+  design_min_images: 10            # categories below are flagged in the report
+  seed: 0
+
+recover:
+  tau_quantile: 0.99               # tau = 99th percentile of R on DESIGN
+  rs_quantile: 0.99                # r_s = median nearest-candidate distance
+  budgets: [0.001, 0.005, 0.01]    # maximum memory size, as a fraction of the TRAIN pool
+  main_budget: 0.01                # budget used in Tables 1 and 2
+  rs_min: 0.0001                   # explicit floor for r_s (exact duplicates DESIGN/TRAIN); flagged in the report
+  max_links: 1000000000            # safety limit on the exact coverage graph (pairs); about 8 bytes per pair in RAM
+
+ablation:
+  random_seeds: [0, 1, 2]
+  shuffle_seeds: [0, 1, 2]
+  constant_radius_percentiles: [25, 50, 75]   # of the ReCover radii on DESIGN
+
+baselines:
+  b2_weight: 0.5                   # weighted sum: w * R/s_R + (1-w) * d/s_d
+  b2_norm_quantile: 0.95           # s_R, s_d: 95th percentile of the CAL patches
+  patchcore: true                  # official-style PatchCore with WideResNet-50
+  patchcore_coreset: 0.01
+
+evaluation:                        # identical for every method (Dinomaly protocol)
+  map_size: 256
+  gauss_kernel: 5
+  gauss_sigma: 4
+  image_top_ratio: 0.01            # image score = mean of the top 1 % pixels
+  cal_quantile: 0.99               # image threshold T_img on CAL
+  recall_for_fpr: 0.95             # FPR at 95 % recall
+  pro_thresholds: 200
+
+runtime:
+  batch_size: 16
+  num_workers: 8
+  seed: 1                          # Dinomaly training seed
+  tf32: true                       # faster matrix products on Ampere GPUs or newer

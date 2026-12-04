@@ -1,0 +1,19 @@
+cd ~/recover_code
+cat > .gitignore <<'EOF'
+data/
+.venv/
+Dinomaly/
+_archive_*/
+__pycache__/
+work/models/
+work/final_memories/
+work/logs/
+*.pth
+*.pt
+*.npz
+*.log
+config_backup.yaml
+EOF
+git init
+git add .
+git commit -m "ReCover: code and results"
